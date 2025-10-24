@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>MrBeast — Mini Replica</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <!-- simple text brand to avoid copying logos -->
+      <div class="logo-square">MB</div>
+      <div class="brand-text">MrBeast — Replica (Demo)</div>
+    </div>
+
+    <div class="search-wrap">
+      <input id="search" placeholder="Search channel..." />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div class="actions">
+      <button id="subscribeBtn">Subscribe</button>
+      <button id="bellBtn">🔔</button>
+    </div>
+  </header>
+
+  <div class="channel-hero">
+    <div class="hero-left">
+      <div class="avatar"></div>
+      <div class="channel-info">
+        <h1 id="channelName">MrBeast (Demo)</h1>
+        <div class="subcount">400M subscribers • 1.2B views (demo)</div>
+      </div>
+      <button id="real-channel" class="view-on-youtube">Open on YouTube</button>
+    </div>
+    <div class="hero-right">
+      <div class="hero-stats">Featured • Top videos</div>
+    </div>
+  </div>
+
+  <div class="layout">
+    <aside class="left-nav">
+      <div class="nav-item">Home</div>
+      <div class="nav-item">Videos</div>
+      <div class="nav-item">Playlists</div>
+      <div class="nav-item">Community</div>
+    </aside>
+
+    <main class="main-area">
+      <section class="player-card">
+        <div id="playerWrap" class="player-wrap">
+          <!-- Main iframe player: src set by JS when user clicks thumbnails -->
+          <iframe id="ytplayer"
+                  src="https://www.youtube.com/embed/0e3GPea1Tyg?rel=0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen
+                  frameborder="0"></iframe>
+        </div>
+
+        <div class="video-meta">
+          <h2 id="videoTitle">$456,000 Squid Game In Real Life! (Demo)</h2>
+          <div id="videoStats" class="small">882M views • 3 years ago</div>
+          <div class="controls-row">
+            <button id="likeBtn">👍 9.2M</button>
+            <button id="shareBtn">Share</button>
+            <button id="saveBtn">Save</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="thumbs-grid" id="thumbs">
+        <!-- thumbnails injected by syripts.js -->
+      </section>
+    </main>
+
+    <aside class="right-col">
+      <div class="side-card">
+        <h3>About (demo)</h3>
+        <p>This is a demo replica layout — videos embed from YouTube.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">Demo channel replica · For educational use</footer>
+
+  <script src="syripts.js"></script>
+</body>
+</html>
